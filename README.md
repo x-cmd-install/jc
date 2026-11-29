@@ -14,13 +14,13 @@ x install jc
 
 ## Code insight
 
-Total: **125,886** lines of code across **2119** files in the top 5 languages.
+Total: **132,237** lines of code across **2163** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 111,836 | 3,729 | 18,602 | 581 |
-| Json | 12,142 | 0 | 0 | 1517 |
-| Sh | 756 | 47 | 63 | 11 |
+| Python | 114,863 | 3,848 | 19,037 | 596 |
+| Json | 15,413 | 0 | 0 | 1546 |
+| Sh | 809 | 64 | 68 | 11 |
 | Ini | 477 | 205 | 57 | 6 |
 | Xml | 295 | 1 | 1 | 4 |
 
@@ -41,43 +41,43 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.26.2` (2026-10-29)
-- **Last commit**: 2026-10-29
+- **Latest**: `v1.26.3` (2026-11-29)
+- **Last commit**: 2026-11-29
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 8,711 · **Forks**: 283 · **Open issues**: 413 · **Contributors**: 85
+- **Stars**: 8,711 · **Forks**: 283 · **Open issues**: 415 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 425 · **Open PRs**: 7 · **Closed issues**: 382 · **Open issues**: 31 · **Commits**: 4616
+- **Releases**: 58 · **Merged PRs**: 428 · **Open PRs**: 5 · **Closed issues**: 400 · **Open issues**: 15 · **Commits**: 4755
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 31 | 4 | 0 | 12 | 0 |
-| last60d | 2026-09-29 | 2 | 118 | 6 | 7 | 17 | 437 |
-| 90d | 2026-08-30 | 3 | 138 | 7 | 13 | 17 | 465 |
-| last180d | 2026-06-01 | 4 | 166 | 7 | 20 | 17 | 522 |
-| 360d | 2025-12-03 | 4 | 174 | 7 | 34 | 17 | 560 |
-| last720d | 2024-12-08 | 6 | 182 | 7 | 68 | 18 | 770 |
+| 30d | 2026-10-30 | 1 | 32 | 2 | 9 | 3 | 88 |
+| last60d | 2026-09-30 | 3 | 121 | 4 | 22 | 4 | 535 |
+| 90d | 2026-08-31 | 4 | 141 | 5 | 28 | 4 | 565 |
+| last180d | 2026-06-02 | 5 | 169 | 5 | 35 | 4 | 622 |
+| 360d | 2025-12-04 | 5 | 177 | 5 | 49 | 4 | 660 |
+| last720d | 2024-12-09 | 7 | 185 | 5 | 83 | 5 | 909 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [jc-1.26.2-1.aarch64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.2/jc-1.26.2-1.aarch64.rpm) | 10.6 MiB | `runtime/rpm/aarch64` |
-| [jc-1.26.2-1.x86_64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.2/jc-1.26.2-1.x86_64.rpm) | 10.7 MiB | `runtime/rpm/x86_64` |
-| [jc-1.26.2-darwin-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.2/jc-1.26.2-darwin-aarch64.tar.gz) | 11.0 MiB | `native/darwin/arm64` |
-| [jc-1.26.2-darwin-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.2/jc-1.26.2-darwin-x86_64.tar.gz) | 11.1 MiB | `native/darwin/x64` |
-| [jc-1.26.2-linux-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.2/jc-1.26.2-linux-aarch64.tar.gz) | 10.7 MiB | `native/linux/arm64` |
-| [jc-1.26.2-linux-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.2/jc-1.26.2-linux-x86_64.tar.gz) | 10.9 MiB | `native/linux/x64` |
-| [jc-1.26.2-windows.zip](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.2/jc-1.26.2-windows.zip) | 10.4 MiB | `native/win/x64` |
-| [jc-1.26.2.msi](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.2/jc-1.26.2.msi) | 11.2 MiB | `other` |
-| [jc_1.26.2-1_amd64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.2/jc_1.26.2-1_amd64.deb) | 10.8 MiB | `runtime/deb/amd64` |
-| [jc_1.26.2-1_arm64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.2/jc_1.26.2-1_arm64.deb) | 10.6 MiB | `runtime/deb/arm64` |
+| [jc-1.26.3-1.aarch64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-1.aarch64.rpm) | 10.6 MiB | `runtime/rpm/aarch64` |
+| [jc-1.26.3-1.x86_64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-1.x86_64.rpm) | 10.7 MiB | `runtime/rpm/x86_64` |
+| [jc-1.26.3-darwin-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-darwin-aarch64.tar.gz) | 11.0 MiB | `native/darwin/arm64` |
+| [jc-1.26.3-darwin-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-darwin-x86_64.tar.gz) | 11.1 MiB | `native/darwin/x64` |
+| [jc-1.26.3-linux-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-linux-aarch64.tar.gz) | 10.8 MiB | `native/linux/arm64` |
+| [jc-1.26.3-linux-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-linux-x86_64.tar.gz) | 10.9 MiB | `native/linux/x64` |
+| [jc-1.26.3-windows.zip](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-windows.zip) | 10.4 MiB | `native/win/x64` |
+| [jc-1.26.3.msi](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3.msi) | 11.3 MiB | `other` |
+| [jc_1.26.3-1_amd64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc_1.26.3-1_amd64.deb) | 10.8 MiB | `runtime/deb/amd64` |
+| [jc_1.26.3-1_arm64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc_1.26.3-1_arm64.deb) | 10.7 MiB | `runtime/deb/arm64` |
 
 ## Improve this data
 
@@ -88,4 +88,4 @@ Install metadata for jc lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:45:04Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:13:56Z._
