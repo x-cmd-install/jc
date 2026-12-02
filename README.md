@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 46 | 4 | 8 | 4 | 88 |
-| last60d | 2026-10-02 | 3 | 135 | 6 | 22 | 5 | 535 |
-| 90d | 2026-09-02 | 4 | 155 | 7 | 28 | 5 | 565 |
-| last180d | 2026-06-04 | 5 | 183 | 7 | 35 | 5 | 622 |
-| 360d | 2025-12-06 | 5 | 191 | 7 | 49 | 5 | 660 |
-| last720d | 2024-12-11 | 7 | 199 | 7 | 83 | 6 | 909 |
+| 30d | 2026-11-02 | 1 | 43 | 4 | 8 | 4 | 88 |
+| last60d | 2026-10-03 | 3 | 135 | 6 | 22 | 5 | 535 |
+| 90d | 2026-09-03 | 4 | 155 | 7 | 28 | 5 | 565 |
+| last180d | 2026-06-05 | 5 | 183 | 7 | 35 | 5 | 622 |
+| 360d | 2025-12-07 | 5 | 191 | 7 | 49 | 5 | 660 |
+| last720d | 2024-12-12 | 7 | 199 | 7 | 83 | 6 | 909 |
 
 ## Release assets
 
@@ -79,25 +79,6 @@ Lowest-scoring checks:
 | [jc_1.26.3-1_amd64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc_1.26.3-1_amd64.deb) | 10.8 MiB | `runtime/deb/amd64` |
 | [jc_1.26.3-1_arm64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc_1.26.3-1_arm64.deb) | 10.7 MiB | `runtime/deb/arm64` |
 
-## Distribution status
-
-Reported by **85** distros on [repology.org](https://repology.org/project/jc). **11** are ✅ on the latest upstream release, **67** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.25.7` | ⚠️ outdated |
-| Debian 14 | `1.25.7` | ⚠️ outdated |
-| Debian 13 | `1.25.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.25.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.25.1` | ⚠️ outdated |
-| Arch | `1.26.3` | ✅ latest |
-| Homebrew | `1.26.3` | ✅ latest |
-| Fedora rawhide | `1.26.3` | ✅ latest |
-| Nix unstable | `1.26.0` | ⚠️ outdated |
-| Void | `1.26.2` | ⚠️ outdated |
-| Alpine edge | `1.26.3` | ✅ latest |
-| openSUSE Tumbleweed | `1.26.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for jc lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jc` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -107,4 +88,4 @@ Install metadata for jc lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:18:46Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:32:12Z._
