@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,722 · **Forks**: 291 · **Open issues**: 421 · **Contributors**: 99
+- **Stars**: 8,724 · **Forks**: 291 · **Open issues**: 421 · **Contributors**: 99
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 35 | 21 | 4 | 8 | 52 |
-| last60d | 2026-10-18 | 3 | 129 | 22 | 17 | 9 | 498 |
-| 90d | 2026-09-18 | 4 | 150 | 24 | 24 | 10 | 538 |
-| last180d | 2026-06-20 | 4 | 185 | 24 | 34 | 10 | 617 |
-| 360d | 2025-12-22 | 5 | 195 | 24 | 46 | 10 | 650 |
-| last720d | 2024-12-27 | 7 | 203 | 24 | 80 | 11 | 903 |
+| 30d | 2026-11-18 | 1 | 35 | 21 | 4 | 8 | 52 |
+| last60d | 2026-10-19 | 2 | 129 | 21 | 17 | 9 | 498 |
+| 90d | 2026-09-19 | 4 | 147 | 24 | 24 | 10 | 538 |
+| last180d | 2026-06-21 | 4 | 185 | 24 | 34 | 10 | 617 |
+| 360d | 2025-12-23 | 5 | 195 | 24 | 46 | 10 | 650 |
+| last720d | 2024-12-28 | 7 | 203 | 24 | 80 | 11 | 903 |
 
 ## Release assets
 
@@ -79,6 +79,25 @@ Lowest-scoring checks:
 | [jc_1.26.3-1_amd64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc_1.26.3-1_amd64.deb) | 10.8 MiB | `runtime/deb/amd64` |
 | [jc_1.26.3-1_arm64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc_1.26.3-1_arm64.deb) | 10.7 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **90** distros on [repology.org](https://repology.org/project/jc). **23** are ✅ on the latest upstream release, **60** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.25.7` | ⚠️ outdated |
+| Debian 14 | `1.25.7` | ⚠️ outdated |
+| Debian 13 | `1.25.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.25.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.25.1` | ⚠️ outdated |
+| Arch | `1.26.3` | ✅ latest |
+| Homebrew | `1.26.3` | ✅ latest |
+| Fedora rawhide | `1.26.3` | ✅ latest |
+| Nix unstable | `1.26.3` | ✅ latest |
+| Void | `1.26.3` | ✅ latest |
+| Alpine edge | `1.26.3` | ✅ latest |
+| openSUSE Tumbleweed | `1.26.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for jc lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jc` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +107,4 @@ Install metadata for jc lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:07:43Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:05:54Z._
