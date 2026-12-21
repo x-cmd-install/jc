@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 449 · **Open PRs**: 20 · **Closed issues**: 400 · **Open issues**: 21 · **Commits**: 4755
+- **Releases**: 58 · **Merged PRs**: 454 · **Open PRs**: 25 · **Closed issues**: 400 · **Open issues**: 21 · **Commits**: 4755
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 37 | 16 | 4 | 8 | 13 |
-| last60d | 2026-10-21 | 2 | 129 | 17 | 16 | 9 | 255 |
-| 90d | 2026-09-21 | 3 | 147 | 20 | 24 | 10 | 537 |
-| last180d | 2026-06-23 | 4 | 187 | 20 | 34 | 10 | 617 |
-| 360d | 2025-12-25 | 5 | 197 | 20 | 46 | 10 | 650 |
-| last720d | 2024-12-30 | 7 | 205 | 20 | 80 | 11 | 903 |
+| 30d | 2026-11-21 | 1 | 42 | 21 | 4 | 8 | 13 |
+| last60d | 2026-10-22 | 2 | 134 | 22 | 16 | 9 | 255 |
+| 90d | 2026-09-22 | 3 | 149 | 24 | 23 | 10 | 537 |
+| last180d | 2026-06-24 | 4 | 191 | 25 | 34 | 10 | 617 |
+| 360d | 2025-12-26 | 5 | 202 | 25 | 46 | 10 | 650 |
+| last720d | 2024-12-31 | 7 | 210 | 25 | 80 | 11 | 903 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for jc lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:47:23Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:20:12Z._
