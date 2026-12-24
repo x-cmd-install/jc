@@ -14,15 +14,15 @@ x install jc
 
 ## 代码洞察
 
-合计: **132,237** 行代码（覆盖前 5 种语言、共 **2163** 个文件）。
+合计: **153,455** 行代码（覆盖前 5 种语言、共 **2415** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 114,863 | 3,848 | 19,037 | 596 |
-| Json | 15,413 | 0 | 0 | 1546 |
-| Sh | 809 | 64 | 68 | 11 |
+| Python | 131,792 | 4,800 | 21,527 | 610 |
+| Json | 19,678 | 0 | 0 | 1782 |
+| Sh | 817 | 64 | 68 | 11 |
 | Ini | 477 | 205 | 57 | 6 |
-| Xml | 295 | 1 | 1 | 4 |
+| Yaml | 296 | 6 | 16 | 6 |
 
 ## OpenSSF Scorecard 评分
 
@@ -41,62 +41,43 @@ x install jc
 
 ## 发布
 
-- **最新版本**: `v1.26.3` (2026-11-29)
-- **最近提交**: 2026-11-29
+- **最新版本**: `v1.27.0` (2026-12-23)
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 8,726 · **Fork**: 299 · **开放 issue**: 423 · **贡献者**: 99
+- **Star**: 8,726 · **Fork**: 304 · **开放 issue**: 431 · **贡献者**: 108
 
 ## 累计统计
 
-- **发布数**: 58 · **已合并 PR**: 472 · **开放 PR**: 13 · **已关闭 issue**: 403 · **开放 issue**: 20 · **提交数**: 4755
+- **发布数**: 59 · **已合并 PR**: 482 · **开放 PR**: 13 · **已关闭 issue**: 419 · **开放 issue**: 12 · **提交数**: 5066
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 58 | 12 | 4 | 10 | 13 |
-| last60d | 2026-10-24 | 2 | 141 | 12 | 15 | 11 | 255 |
-| 90d | 2026-09-24 | 3 | 164 | 13 | 22 | 12 | 537 |
-| last180d | 2026-06-26 | 4 | 209 | 13 | 33 | 12 | 617 |
-| 360d | 2025-12-28 | 5 | 220 | 13 | 46 | 12 | 650 |
-| last720d | 2025-01-02 | 7 | 228 | 13 | 80 | 13 | 903 |
+| 30d | 2026-11-24 | 2 | 62 | 12 | 12 | 8 | 275 |
+| last60d | 2026-10-25 | 3 | 142 | 12 | 26 | 8 | 518 |
+| 90d | 2026-09-25 | 4 | 174 | 13 | 33 | 9 | 802 |
+| last180d | 2026-06-27 | 5 | 219 | 13 | 44 | 9 | 883 |
+| 360d | 2025-12-29 | 6 | 230 | 13 | 57 | 9 | 916 |
+| last720d | 2025-01-03 | 8 | 238 | 13 | 90 | 10 | 1214 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [jc-1.26.3-1.aarch64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-1.aarch64.rpm) | 10.6 MiB | `runtime/rpm/aarch64` |
-| [jc-1.26.3-1.x86_64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-1.x86_64.rpm) | 10.7 MiB | `runtime/rpm/x86_64` |
-| [jc-1.26.3-darwin-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-darwin-aarch64.tar.gz) | 11.0 MiB | `native/darwin/arm64` |
-| [jc-1.26.3-darwin-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-darwin-x86_64.tar.gz) | 11.1 MiB | `native/darwin/x64` |
-| [jc-1.26.3-linux-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-linux-aarch64.tar.gz) | 10.8 MiB | `native/linux/arm64` |
-| [jc-1.26.3-linux-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-linux-x86_64.tar.gz) | 10.9 MiB | `native/linux/x64` |
-| [jc-1.26.3-windows.zip](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-windows.zip) | 10.4 MiB | `native/win/x64` |
-| [jc-1.26.3.msi](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3.msi) | 11.3 MiB | `other` |
-| [jc_1.26.3-1_amd64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc_1.26.3-1_amd64.deb) | 10.8 MiB | `runtime/deb/amd64` |
-| [jc_1.26.3-1_arm64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc_1.26.3-1_arm64.deb) | 10.7 MiB | `runtime/deb/arm64` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/jc) 上共有 **90** 个发行版报告此项目。**23** 个 ✅ 已是最新上游版本，**60** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.25.7` | ⚠️ outdated |
-| Debian 14 | `1.25.7` | ⚠️ outdated |
-| Debian 13 | `1.25.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.25.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.25.1` | ⚠️ outdated |
-| Arch | `1.26.3` | ✅ latest |
-| Homebrew | `1.26.3` | ✅ latest |
-| Fedora rawhide | `1.26.3` | ✅ latest |
-| Nix unstable | `1.26.3` | ✅ latest |
-| Void | `1.26.3` | ✅ latest |
-| Alpine edge | `1.26.3` | ✅ latest |
-| openSUSE Tumbleweed | `1.26.3` | ✅ latest |
+| [jc-1.27.0-1.aarch64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-1.aarch64.rpm) | 10.7 MiB | `runtime/rpm/aarch64` |
+| [jc-1.27.0-1.x86_64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-1.x86_64.rpm) | 10.9 MiB | `runtime/rpm/x86_64` |
+| [jc-1.27.0-darwin-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-darwin-aarch64.tar.gz) | 11.2 MiB | `native/darwin/arm64` |
+| [jc-1.27.0-darwin-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-darwin-x86_64.tar.gz) | 11.2 MiB | `native/darwin/x64` |
+| [jc-1.27.0-linux-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-linux-aarch64.tar.gz) | 10.9 MiB | `native/linux/arm64` |
+| [jc-1.27.0-linux-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-linux-x86_64.tar.gz) | 11.0 MiB | `native/linux/x64` |
+| [jc-1.27.0-windows.zip](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-windows.zip) | 10.5 MiB | `native/win/x64` |
+| [jc-1.27.0.msi](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0.msi) | 11.4 MiB | `other` |
+| [jc_1.27.0-1_amd64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc_1.27.0-1_amd64.deb) | 10.9 MiB | `runtime/deb/amd64` |
+| [jc_1.27.0-1_arm64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc_1.27.0-1_arm64.deb) | 10.8 MiB | `runtime/deb/arm64` |
 
 ## 改进这些数据
 
@@ -107,4 +88,4 @@ jc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T05:50:14Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T05:59:55Z._

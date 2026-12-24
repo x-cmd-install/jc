@@ -14,15 +14,15 @@ x install jc
 
 ## Code insight
 
-Total: **132,237** lines of code across **2163** files in the top 5 languages.
+Total: **153,455** lines of code across **2415** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 114,863 | 3,848 | 19,037 | 596 |
-| Json | 15,413 | 0 | 0 | 1546 |
-| Sh | 809 | 64 | 68 | 11 |
+| Python | 131,792 | 4,800 | 21,527 | 610 |
+| Json | 19,678 | 0 | 0 | 1782 |
+| Sh | 817 | 64 | 68 | 11 |
 | Ini | 477 | 205 | 57 | 6 |
-| Xml | 295 | 1 | 1 | 4 |
+| Yaml | 296 | 6 | 16 | 6 |
 
 ## OpenSSF Scorecard
 
@@ -41,62 +41,43 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.26.3` (2026-11-29)
-- **Last commit**: 2026-11-29
+- **Latest**: `v1.27.0` (2026-12-23)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 8,726 · **Forks**: 299 · **Open issues**: 423 · **Contributors**: 99
+- **Stars**: 8,726 · **Forks**: 304 · **Open issues**: 431 · **Contributors**: 108
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 472 · **Open PRs**: 13 · **Closed issues**: 403 · **Open issues**: 20 · **Commits**: 4755
+- **Releases**: 59 · **Merged PRs**: 482 · **Open PRs**: 13 · **Closed issues**: 419 · **Open issues**: 12 · **Commits**: 5066
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 58 | 12 | 4 | 10 | 13 |
-| last60d | 2026-10-24 | 2 | 141 | 12 | 15 | 11 | 255 |
-| 90d | 2026-09-24 | 3 | 164 | 13 | 22 | 12 | 537 |
-| last180d | 2026-06-26 | 4 | 209 | 13 | 33 | 12 | 617 |
-| 360d | 2025-12-28 | 5 | 220 | 13 | 46 | 12 | 650 |
-| last720d | 2025-01-02 | 7 | 228 | 13 | 80 | 13 | 903 |
+| 30d | 2026-11-24 | 2 | 62 | 12 | 12 | 8 | 275 |
+| last60d | 2026-10-25 | 3 | 142 | 12 | 26 | 8 | 518 |
+| 90d | 2026-09-25 | 4 | 174 | 13 | 33 | 9 | 802 |
+| last180d | 2026-06-27 | 5 | 219 | 13 | 44 | 9 | 883 |
+| 360d | 2025-12-29 | 6 | 230 | 13 | 57 | 9 | 916 |
+| last720d | 2025-01-03 | 8 | 238 | 13 | 90 | 10 | 1214 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [jc-1.26.3-1.aarch64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-1.aarch64.rpm) | 10.6 MiB | `runtime/rpm/aarch64` |
-| [jc-1.26.3-1.x86_64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-1.x86_64.rpm) | 10.7 MiB | `runtime/rpm/x86_64` |
-| [jc-1.26.3-darwin-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-darwin-aarch64.tar.gz) | 11.0 MiB | `native/darwin/arm64` |
-| [jc-1.26.3-darwin-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-darwin-x86_64.tar.gz) | 11.1 MiB | `native/darwin/x64` |
-| [jc-1.26.3-linux-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-linux-aarch64.tar.gz) | 10.8 MiB | `native/linux/arm64` |
-| [jc-1.26.3-linux-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-linux-x86_64.tar.gz) | 10.9 MiB | `native/linux/x64` |
-| [jc-1.26.3-windows.zip](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3-windows.zip) | 10.4 MiB | `native/win/x64` |
-| [jc-1.26.3.msi](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc-1.26.3.msi) | 11.3 MiB | `other` |
-| [jc_1.26.3-1_amd64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc_1.26.3-1_amd64.deb) | 10.8 MiB | `runtime/deb/amd64` |
-| [jc_1.26.3-1_arm64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.26.3/jc_1.26.3-1_arm64.deb) | 10.7 MiB | `runtime/deb/arm64` |
-
-## Distribution status
-
-Reported by **90** distros on [repology.org](https://repology.org/project/jc). **23** are ✅ on the latest upstream release, **60** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.25.7` | ⚠️ outdated |
-| Debian 14 | `1.25.7` | ⚠️ outdated |
-| Debian 13 | `1.25.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.25.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.25.1` | ⚠️ outdated |
-| Arch | `1.26.3` | ✅ latest |
-| Homebrew | `1.26.3` | ✅ latest |
-| Fedora rawhide | `1.26.3` | ✅ latest |
-| Nix unstable | `1.26.3` | ✅ latest |
-| Void | `1.26.3` | ✅ latest |
-| Alpine edge | `1.26.3` | ✅ latest |
-| openSUSE Tumbleweed | `1.26.3` | ✅ latest |
+| [jc-1.27.0-1.aarch64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-1.aarch64.rpm) | 10.7 MiB | `runtime/rpm/aarch64` |
+| [jc-1.27.0-1.x86_64.rpm](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-1.x86_64.rpm) | 10.9 MiB | `runtime/rpm/x86_64` |
+| [jc-1.27.0-darwin-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-darwin-aarch64.tar.gz) | 11.2 MiB | `native/darwin/arm64` |
+| [jc-1.27.0-darwin-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-darwin-x86_64.tar.gz) | 11.2 MiB | `native/darwin/x64` |
+| [jc-1.27.0-linux-aarch64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-linux-aarch64.tar.gz) | 10.9 MiB | `native/linux/arm64` |
+| [jc-1.27.0-linux-x86_64.tar.gz](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-linux-x86_64.tar.gz) | 11.0 MiB | `native/linux/x64` |
+| [jc-1.27.0-windows.zip](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-windows.zip) | 10.5 MiB | `native/win/x64` |
+| [jc-1.27.0.msi](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0.msi) | 11.4 MiB | `other` |
+| [jc_1.27.0-1_amd64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc_1.27.0-1_amd64.deb) | 10.9 MiB | `runtime/deb/amd64` |
+| [jc_1.27.0-1_arm64.deb](https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc_1.27.0-1_arm64.deb) | 10.8 MiB | `runtime/deb/arm64` |
 
 ## Improve this data
 
@@ -107,4 +88,4 @@ Install metadata for jc lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:50:13Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:59:54Z._
