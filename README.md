@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,727 · **Forks**: 309 · **Open issues**: 435 · **Contributors**: 108
+- **Stars**: 8,727 · **Forks**: 314 · **Open issues**: 438 · **Contributors**: 108
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 497 · **Open PRs**: 10 · **Closed issues**: 421 · **Open issues**: 14 · **Commits**: 5066
+- **Releases**: 59 · **Merged PRs**: 497 · **Open PRs**: 18 · **Closed issues**: 421 · **Open issues**: 17 · **Commits**: 5066
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 74 | 9 | 14 | 10 | 275 |
-| last60d | 2026-10-26 | 3 | 147 | 9 | 28 | 10 | 518 |
-| 90d | 2026-09-26 | 4 | 189 | 10 | 35 | 11 | 802 |
-| last180d | 2026-06-28 | 5 | 234 | 10 | 46 | 11 | 883 |
-| 360d | 2025-12-30 | 6 | 245 | 10 | 59 | 11 | 916 |
-| last720d | 2025-01-04 | 8 | 253 | 10 | 91 | 12 | 1214 |
+| 30d | 2026-11-26 | 2 | 69 | 16 | 13 | 13 | 275 |
+| last60d | 2026-10-27 | 3 | 136 | 17 | 24 | 13 | 518 |
+| 90d | 2026-09-27 | 4 | 189 | 18 | 35 | 14 | 802 |
+| last180d | 2026-06-29 | 5 | 234 | 18 | 45 | 14 | 883 |
+| 360d | 2025-12-31 | 6 | 245 | 18 | 59 | 14 | 916 |
+| last720d | 2025-01-05 | 8 | 253 | 18 | 91 | 15 | 1214 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for jc lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:47:18Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:43:12Z._
