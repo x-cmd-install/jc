@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 11400071,
       "digest": "sha256:1f1e08100b3f9a5ea9c7868b4afce273b31513e9fc76580c229705ca86da8ac6",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-23T19:32:18Z",
       "updated_at": "2026-12-23T19:32:24Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-1.x86_64.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 11715540,
       "digest": "sha256:bb1733e7424c51d674deaebf2b3038f6b147151030cd7e2f921158557d8f45ed",
-      "download_count": 10,
+      "download_count": 18,
       "created_at": "2026-12-23T19:29:38Z",
       "updated_at": "2026-12-23T19:29:49Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-darwin-aarch64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11774496,
       "digest": "sha256:861455fbe1827ea1086959cfbc765f35989aae9bac70695e014d084b04dbec2a",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-23T19:29:49Z",
       "updated_at": "2026-12-23T19:29:58Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-darwin-x86_64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 11409303,
       "digest": "sha256:4dadef597acd5d848dad4c60f7d670cf5d3e996b715454e535af2ed2ed2235b8",
-      "download_count": 9,
+      "download_count": 13,
       "created_at": "2026-12-23T19:29:58Z",
       "updated_at": "2026-12-23T19:30:06Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-linux-aarch64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 11549949,
       "digest": "sha256:f46f39475a2ef23f25737fb50e5924679e3c24bcbaf686544cb6ed59ed8d2d51",
-      "download_count": 30,
+      "download_count": 44,
       "created_at": "2026-12-23T19:30:06Z",
       "updated_at": "2026-12-23T19:30:14Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-linux-x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 11025938,
       "digest": "sha256:d2eee14b6391a69d37ce5d056f6a8fc66df8b1f27dde9a29cbfd152b162316e8",
-      "download_count": 73,
+      "download_count": 110,
       "created_at": "2026-12-23T19:30:14Z",
       "updated_at": "2026-12-23T19:30:22Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0-windows.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 11966464,
       "digest": "sha256:7fc80aea19e970bffef95408dc1e95b2cd9848caeed461652eaee4f84ba30da8",
-      "download_count": 18,
+      "download_count": 78,
       "created_at": "2026-12-23T19:30:22Z",
       "updated_at": "2026-12-23T19:30:29Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc-1.27.0.msi"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 11469156,
       "digest": "sha256:d437db8446a082b96db9cf63bc66bf35151098b2729fd8c9c2450d34632784b4",
-      "download_count": 11,
+      "download_count": 16,
       "created_at": "2026-12-23T19:31:58Z",
       "updated_at": "2026-12-23T19:32:05Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc_1.27.0-1_amd64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 11331214,
       "digest": "sha256:7ac4a868e69d0516b4f8b0f9369d908cd92a6de74a5eca10ccbae9278c503bdf",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-23T19:32:05Z",
       "updated_at": "2026-12-23T19:32:11Z",
       "browser_download_url": "https://github.com/kellyjonbrazil/jc/releases/download/v1.27.0/jc_1.27.0-1_arm64.deb"
