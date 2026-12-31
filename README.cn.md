@@ -26,13 +26,13 @@ x install jc
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.8 / 10**
+总评分: **4.4 / 10**
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (0/10) — Found 0/9 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -47,22 +47,22 @@ x install jc
 
 ## 流行度
 
-- **Star**: 8,727 · **Fork**: 331 · **开放 issue**: 449 · **贡献者**: 128
+- **Star**: 8,727 · **Fork**: 341 · **开放 issue**: 464 · **贡献者**: 128
 
 ## 累计统计
 
-- **发布数**: 60 · **已合并 PR**: 561 · **开放 PR**: 7 · **已关闭 issue**: 435 · **开放 issue**: 14 · **提交数**: 5195
+- **发布数**: 60 · **已合并 PR**: 591 · **开放 PR**: 9 · **已关闭 issue**: 437 · **开放 issue**: 27 · **提交数**: 5195
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 115 | 5 | 23 | 11 | 251 |
-| last60d | 2026-10-31 | 3 | 164 | 6 | 35 | 11 | 464 |
-| 90d | 2026-10-01 | 5 | 253 | 7 | 48 | 12 | 914 |
-| last180d | 2026-07-03 | 6 | 298 | 7 | 56 | 12 | 995 |
-| 360d | 2026-01-04 | 7 | 309 | 7 | 72 | 12 | 1028 |
-| last720d | 2025-01-09 | 9 | 317 | 7 | 103 | 12 | 1343 |
+| 30d | 2026-12-01 | 2 | 145 | 7 | 24 | 24 | 251 |
+| last60d | 2026-11-01 | 3 | 194 | 8 | 35 | 25 | 464 |
+| 90d | 2026-10-02 | 5 | 283 | 9 | 49 | 26 | 914 |
+| last180d | 2026-07-04 | 6 | 328 | 9 | 57 | 26 | 995 |
+| 360d | 2026-01-05 | 7 | 339 | 9 | 73 | 26 | 1028 |
+| last720d | 2025-01-10 | 9 | 347 | 9 | 104 | 26 | 1343 |
 
 ## Release 资产
 
@@ -88,4 +88,4 @@ jc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:04:24Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:15:01Z._
